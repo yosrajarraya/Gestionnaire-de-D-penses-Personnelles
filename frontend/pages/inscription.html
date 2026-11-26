@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inscription - Gestionnaire de dépenses</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="page-auth">
+    <div class="card carte-auth shadow-sm">
+        <div class="card-body p-4">
+            <div class="text-center mb-4">
+                <span class="logo-auth"><i class="bi bi-person-plus"></i></span>
+                <h1 class="h4 mt-3 mb-1">Créer un compte</h1>
+                <p class="text-muted mb-0">Quelques secondes suffisent</p>
+            </div>
+            <form id="formulaire-inscription" novalidate>
+                <div class="mb-3">
+                    <label class="form-label" for="nom">Nom</label>
+                    <input type="text" class="form-control" id="nom" maxlength="100" required>
+                    <div class="invalid-feedback">Le nom est obligatoire.</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                    <div class="invalid-feedback">Veuillez saisir un email valide.</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="mot-de-passe">Mot de passe</label>
+                    <input type="password" class="form-control" id="mot-de-passe" minlength="6" required>
+                    <div class="invalid-feedback">Au moins 6 caractères.</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="confirmation">Confirmer le mot de passe</label>
+                    <input type="password" class="form-control" id="confirmation" required>
+                    <div class="invalid-feedback" id="erreur-confirmation">Les mots de passe ne correspondent pas.</div>
+                </div>
+                <button type="submit" class="btn btn-principal w-100" id="bouton-envoyer">Créer mon compte</button>
+            </form>
+            <p class="text-center mt-3 mb-0">Déjà inscrit ? <a href="connexion.html">Se connecter</a></p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/pages/inscription.js"></script>
+</body>
+</html>

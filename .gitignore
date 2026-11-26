@@ -1,0 +1,21 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Configuration locale (mots de passe)
+application-local.properties
+.env

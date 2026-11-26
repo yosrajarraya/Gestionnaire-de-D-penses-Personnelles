@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestionnaire de dépenses</title>
+    <script>
+        // Redirige vers le dashboard si l'utilisateur est connecté, sinon vers la connexion
+        window.location.replace(localStorage.getItem("gd_token") ? "pages/dashboard.html" : "pages/connexion.html");
+    </script>
+</head>
+<body></body>
+</html>
